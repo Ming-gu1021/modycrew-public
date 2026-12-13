@@ -8,7 +8,7 @@
 <p align="center"><strong>From everyday tasks to company work, with your AI crew.</strong><br>An AI work app by the Mody team</p>
 <p align="center"><a href="README.ko.md">한국어</a></p>
 
-ModyCrew is a Korean-first desktop app for working with **AI teammates who come with instructions for their jobs**. Hire a specialist to draft customer replies, prepare documents, design a screen or review code. A role defines the work. A model supplies the AI behind it. You can try several roles with one model.
+ModyCrew is a desktop app built in Korea for working with **AI teammates who come with instructions for their jobs**. Hire a specialist to draft customer replies, prepare documents, design a screen or review code. A role defines the work. A model supplies the AI behind it. You can try several roles with one model.
 
 [Download the app](https://mody.ai.kr/modycrew#desktop-downloads) · [Build from source](docs/GETTING_STARTED.md) · [한국어 역할 안내](README.ko.md)
 
@@ -24,7 +24,7 @@ ModyCrew is a Korean-first desktop app for working with **AI teammates who come 
 
 ## Choose a teammate
 
-These are the coordinator and 18 specialist roles in Windows 0.2.180. The public source snapshot, 0.2.159, differs in some roles and menus, including video production. The app interface is in Korean.
+These are the coordinator and 18 specialist roles in Windows 0.2.181. The public source snapshot, 0.2.159, differs in some roles and menus, including video production. Choose English, Korean, Japanese or Simplified Chinese in the Windows installer, on the sign-in screen or in Settings. Core controls are localized. Some tools and detailed instructions still use Korean.
 
 | Role | What they do | Example request |
 | --- | --- | --- |
@@ -50,14 +50,20 @@ These are the coordinator and 18 specialist roles in Windows 0.2.180. The public
 
 **For company work**, give the crew your terminology, template, time zone and approval requirements. For example, “Reply in English and show delivery times in both Seoul and London.” You can also copy an existing role to create a custom teammate. Have the responsible person verify finance, contract and investment research against the original records.
 
+## Adapt a role and schedule work
+
+Open the teammate’s role editor. Add one work preference per line, such as “Use our customer’s time zone and include the order number in the first line.” You can load the previous or original settings, review them and save. Cancel leaves the saved role unchanged.
+
+In Tasks, choose a teammate and set a start time. Run once, daily or weekly. A personal assignment uses the current role and relevant Mody Library instructions each time. If you remove the teammate, the task stops. Reopen the app to run a missed task once. Sending mail and adding events still require your approval.
+
 ## Working with multiple AI models
 
 - **Cross-review skill**. With two or more supported runtimes ready, each writes an independent answer. They review anonymized drafts and a lead summarizes the conclusion and remaining disagreements. With one runtime, a single model considers several perspectives.
 - **Software development**. Provide reproduction steps, the scope of the change and the tests it must pass. Editing files requires a working development runtime and permission for the target folder. Check the execution record to see which tests actually ran.
 
-### In development · assign roles to models in chat
+### Assign roles to models in chat
 
-This feature is not yet in the downloads or public source snapshot above. In the development build, **답변 모델 → 여러 AI에 함께 맡기기** lets you choose two or three models. For example, ask the first to write order-processing code, the second to test duplicate submissions and the third to review the checkout screen.
+In the 0.2.181 desktop download, **답변 모델 → 여러 AI에 함께 맡기기** lets you choose two or three models. For example, ask the first to write order-processing code, the second to test duplicate submissions and the third to review the checkout screen.
 
 The models draft in parallel, exchange reviews and send their findings to the first model for synthesis. The selected models receive your input and share their results. Two models use up to five calls and three use up to seven. Account limits and charges may apply. This step produces drafts without editing files or sending mail.
 
